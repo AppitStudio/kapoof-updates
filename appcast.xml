@@ -3,6 +3,28 @@
     <channel>
         <title>Kapoof</title>
         <item>
+            <title>0.1.0-beta.2</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Wed, 02 Dec 2026 23:29:22 +0200</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-beta.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/kapoof-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+        <h2>Kapoof 0.1.0 Beta 2</h2>
+        <ul>
+            <li>Activate Kapoof and grant both macOS permissions in one rounded, edge-to-edge setup window.</li>
+            <li>The setup burns away to reveal the Animation Library. Preview effects any time during setup.</li>
+            <li>Kapoof prepares the Dock for custom minimize effects where supported.</li>
+            <li>Find the new Kapoof icon throughout the app, and visit About Kapoof for version details and Appit Studio support.</li>
+        </ul>
+        <p>Requires macOS 26 or later.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/kapoof-updates/releases/download/v0.1.0-beta.2/Kapoof.dmg" length="6206238" type="application/octet-stream" sparkle:edSignature="5ACxIKombTdXGPaI4Egfrqrf85H9zh8CMapGgTeXtWTaB4G1BMXoRc6rHYbzoZU16KJdiU/rtDMMJKyEMeipAg=="/>
+        </item>
+        <item>
             <title>0.1.0-beta.1</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Wed, 02 Dec 2026 23:00:26 +0200</pubDate>
