@@ -7,8 +7,8 @@ The [Sparkle appcast](https://appitstudio.github.io/kapoof-updates/appcast.xml) 
 Use the shared `MacApps/updates/skills/scripts/release.py` runner. The Kapoof installer template is under `MacApps/updates/Kapoof`.
 
 - The release Mac needs the Developer ID identity, the `appit-notary` notarization profile, and the Kapoof Sparkle signing key in the runner's protected key directory.
-- Configure Keyper's `window-effects` product and `stable` track. Store the Kapoof runtime product token under Keychain service `com.appitstudio.keyper.beta.kapoof`. Set `KEYPER_RELEASE_TOKEN` in this repository's Actions secrets using the dedicated track credential.
-- Run `status kapoof` to check the source and feed. For the first beta, run `prepare kapoof --version 0.1.0-beta.1 --build 2 --channel beta`, then `build`, `dmg`, and `sign` with `kapoof --version 0.1.0-beta.1`. Use `prepare --scratch` and `feed --dry-run` for a local rehearsal.
+- Configure Keyper's `window-effects` product (Kapoof Basic) and `stable` track. Store the Kapoof runtime product token under Keychain service `com.appitstudio.keyper.beta.kapoof`. Set `KEYPER_RELEASE_TOKEN` in this repository's Actions secrets using the dedicated track credential.
+- Run `status kapoof` to check the source and feed. For the first beta, run `prepare kapoof --version 0.1.0-beta.1 --build BUILD --channel beta` with the next build number, then `build`, `dmg`, and `sign` with `kapoof --version 0.1.0-beta.1`. Use `prepare --scratch` and `feed --dry-run` for a local rehearsal.
 - Prepare the feed with `feed kapoof --version 0.1.0-beta.1 --cdata notes.html`. When the beta is approved, run `publish kapoof --version 0.1.0-beta.1 --gh-body notes.md`. The workflow registers the feed with Keyper before deploying it to Pages.
 - Install the first beta directly from its DMG. To verify the next beta, check for updates from the first beta while signed into a test license with update access. Confirm the new version is installed and a stable build ignores the beta item.
 
