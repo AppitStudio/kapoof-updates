@@ -2,5 +2,25 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Kapoof</title>
+        <item>
+            <title>0.1.0-beta.1</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Wed, 02 Dec 2026 23:00:26 +0200</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/kapoof-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+        <p>Kapoof lets you choose separate animations for minimizing and closing windows.</p>
+        <ul>
+            <li>Preview effects in the animation library, browse the packs, and search by name.</li>
+            <li>Adjust animation speed and turn effect sounds on or off.</li>
+        </ul>
+        <p>Requires macOS 26 or later. Desktop effects require a Kapoof Basic license, Accessibility access, and Screen Recording access.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/kapoof-updates/releases/download/v0.1.0-beta.1/Kapoof.dmg" length="6077795" type="application/octet-stream" sparkle:edSignature="IYuIMM6bPLoN2YGTQb7QWA7e/ZL0dsi+V0lUssQcCSWCz76sowlPHTTksAcOKkb54UqFSJeyeDFVwxpYNj/cBQ=="/>
+        </item>
     </channel>
 </rss>
