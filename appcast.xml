@@ -3,6 +3,27 @@
     <channel>
         <title>Kapoof</title>
         <item>
+            <title>0.1.0-beta.3</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Wed, 02 Dec 2026 23:54:13 +0200</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-beta.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/kapoof-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+        <h2>Kapoof 0.1.0 Beta 3</h2>
+        <ul>
+            <li>Finish activation and macOS permissions before entering the Animation Library.</li>
+            <li>Click an animation to assign and preview it for Minimize or Close.</li>
+            <li>Turn on Shuffle from the library header for the selected action. Turn it off to return to your previous choice.</li>
+        </ul>
+        <p>Requires macOS 26 or later.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/kapoof-updates/releases/download/v0.1.0-beta.3/Kapoof.dmg" length="6201425" type="application/octet-stream" sparkle:edSignature="8uxoaXTm4Mzov/EG/+Cf8BIvvxso5JalLo5dUIny0s+1fOe1TcZBBFpgTHybpdqW8kBTg/hp23Dl1uiyGKtyDQ=="/>
+        </item>
+        <item>
             <title>0.1.0-beta.2</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Wed, 02 Dec 2026 23:29:22 +0200</pubDate>
