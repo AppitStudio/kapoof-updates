@@ -3,6 +3,28 @@
     <channel>
         <title>Kapoof</title>
         <item>
+            <title>0.1.0</title>
+            <pubDate>Thu, 03 Dec 2026 20:35:43 +0200</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/kapoof-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+        <h2>Kapoof 0.1.0</h2>
+        <p>Give minimizing and closing windows their own animations.</p>
+        <ul>
+            <li>Preview effects in the Animation Library and assign a different effect to each action.</li>
+            <li>Turn on Shuffle for Minimize or Close, adjust the animation speed, and choose whether to play effect sounds.</li>
+            <li>Choose where Kapoof appears in Settings. Show it in the Dock, the menu bar, or both.</li>
+            <li>Kapoof Basic includes a collection of animations. Kapoof Pro unlocks the full library.</li>
+        </ul>
+        <p>Requires macOS 26 or later. Desktop effects require Accessibility and Screen Recording permissions.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/kapoof-updates/releases/download/v0.1.0/Kapoof.dmg" length="6264770" type="application/octet-stream" sparkle:edSignature="tAAS9TGLw78pXbFpxbgJ0NXqBK//S/NsVEKxjVnw3PEB90oJ/slSWQJeV84sDgbVYLncBGUAh69DHlW1P3uODQ=="/>
+        </item>
+        <item>
             <title>0.1.0-beta.5</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Thu, 03 Dec 2026 18:03:44 +0200</pubDate>
