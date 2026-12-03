@@ -3,6 +3,26 @@
     <channel>
         <title>Kapoof</title>
         <item>
+            <title>0.1.0-beta.5</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Thu, 03 Dec 2026 18:03:44 +0200</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-beta.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/kapoof-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                <h2>Kapoof 0.1.0 Beta 5</h2>
+                <ul>
+                    <li>Kapoof takes priority for the minimize and close animations you choose, even when an older dock app is running or a dock app stops responding.</li>
+                    <li>Compatible CoolDock and ExtraDock builds pause their matching effects while Kapoof handles them. Older dock builds can still play their own effects.</li>
+                </ul>
+                <p>Requires macOS 26 or later.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/kapoof-updates/releases/download/v0.1.0-beta.5/Kapoof.dmg" length="6264050" type="application/octet-stream" sparkle:edSignature="Zd1ryuxjI7pVPVjoSmH9xTZXEODZJOA31U0Z8rXBMfXdhNs88392DSTDHgYsgFRPqDDMwun0foiOgcOpMM99Aw=="/>
+        </item>
+        <item>
             <title>0.1.0-beta.4</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Thu, 03 Dec 2026 15:59:49 +0200</pubDate>
