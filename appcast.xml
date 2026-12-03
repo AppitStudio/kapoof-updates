@@ -3,6 +3,28 @@
     <channel>
         <title>Kapoof</title>
         <item>
+            <title>0.1.0-beta.4</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Thu, 03 Dec 2026 15:59:49 +0200</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-beta.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/kapoof-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                <h2>Kapoof 0.1.0 Beta 4</h2>
+                <ul>
+                    <li>Activate Kapoof Basic or Pro. Basic includes a collection of window animations, and Pro unlocks the full library.</li>
+                    <li>Choose where Kapoof appears in Settings → General. Show it in the Dock, the menu bar, or both.</li>
+                    <li>With compatible builds of CoolDock and ExtraDock 5, one app handles each window action at a time. Kapoof keeps your animation choices and resumes when the other app stops using that action.</li>
+                    <li>If an older build with window effects is running, update or quit it to let Kapoof take over.</li>
+                </ul>
+                <p>Requires macOS 26 or later.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/kapoof-updates/releases/download/v0.1.0-beta.4/Kapoof.dmg" length="6262698" type="application/octet-stream" sparkle:edSignature="m413jPfb4IxWqaAFueGmCctVYd56fBktbwBsXyT+0GZMU6McYrKh6/lXrWEq/LIPaklmyDpw4aJN1nDMDRqbCg=="/>
+        </item>
+        <item>
             <title>0.1.0-beta.3</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Wed, 02 Dec 2026 23:54:13 +0200</pubDate>
