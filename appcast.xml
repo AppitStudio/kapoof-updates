@@ -3,6 +3,29 @@
     <channel>
         <title>Kapoof</title>
         <item>
+            <title>0.1.2-beta.1</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Fri, 04 Dec 2026 17:55:32 +0200</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>0.1.2-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/kapoof-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+        <h2>Kapoof 0.1.2 Beta 1</h2>
+        <ul>
+            <li><strong>Animate app hide.</strong> Turn on <strong>Settings › General › Animate app hide</strong> to fade recently visible windows when you hide their app. Try ⌘H, the app’s Hide menu item, or Supercharge’s Dock-click option.</li>
+            <li><strong>Close and minimize.</strong> The red close button can now trigger effects when the macOS Dock is visible. Minimize starts from the original window position when available and stops if you restore the window during the effect.</li>
+            <li><strong>Effect takeover.</strong> Kapoof can play effects when the shared priority lock fails and no other Kapoof copy is running. When another copy blocks takeover, the library can show its location and offer to quit it.</li>
+            <li><strong>Multiple displays.</strong> Improved effect placement after reconnecting a display and visibility across Spaces. Diagnostics include display layout and capture details.</li>
+            <li><strong>Setup and compatibility.</strong> Menu Bar Only reapplies your Dock preference when Kapoof becomes active. Setup explains the per-app <strong>Ask First</strong> and <strong>At Any Time</strong> choices on macOS 27.3 or later. Kapoof skips Banktivity window effects to avoid interfering with transaction entry.</li>
+        </ul>
+        <p>If an effect fails or stutters, reproduce it, then choose <strong>Settings › About › Export Diagnostics…</strong> and attach the report when contacting support.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/kapoof-updates/releases/download/v0.1.2-beta.1/Kapoof.dmg" length="6462148" type="application/octet-stream" sparkle:edSignature="Ce0qERF6jzG4cTbl0rLzY4oXq+JYAHmwA5ZuqOkOCvHDskZ9/1KVIkOyrgHL3QS0Vaci2krKRuWrHFkb+pAfAg=="/>
+        </item>
+        <item>
             <title>0.1.1</title>
             <pubDate>Fri, 04 Dec 2026 10:18:15 +0200</pubDate>
             <sparkle:version>14</sparkle:version>
