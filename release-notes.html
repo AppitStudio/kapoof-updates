@@ -9,6 +9,25 @@
 </head>
 <body>
     <h1>Kapoof release notes</h1>
+<div data-sparkle-version="0.1.2">
+<h2>Kapoof 0.1.2</h2>
+<p>This update adds an animation for hiding apps and makes close effects work when the macOS Dock is visible.</p>
+<h3>New: Animate app hide</h3>
+<p>Turn on Settings › General › Animate app hide to fade an app’s recently visible windows when you hide it, with Command-H, the app’s Hide menu item, or Supercharge’s Dock-click option. It’s off until you turn it on.</p>
+<h3>What changed</h3>
+<ul>
+    <li>The red close button plays your close effect when the macOS Dock is visible.</li>
+    <li>Minimize starts from the window’s original position when available, and stops if you restore the window during the effect.</li>
+    <li>If Kapoof can’t use its effects folder, it plays your effects anyway. It shows the “another copy” message only when another copy of Kapoof is really running, shows where that copy is, and offers to quit it.</li>
+    <li>Effects appear in the right place after you reconnect a display, and stay visible across Spaces.</li>
+    <li>Menu Bar Only puts your Dock icon preference back when Kapoof becomes active.</li>
+    <li>On macOS 27.3 or later, setup explains the per-app Ask First and At Any Time choices.</li>
+    <li>Kapoof skips Banktivity windows so it never gets in the way of entering transactions.</li>
+    <li>Export Diagnostics now includes your display layout and window capture details.</li>
+</ul>
+<p>Effects apply to individual window closes and minimizes, and to app hide when you turn it on. Quit keeps its system behavior. If an effect fails or stutters, reproduce it, then choose Settings › About › Export Diagnostics… and send the file to support@appitstudio.com.</p>
+</div>
+
 <div data-sparkle-version="0.1.1">
 <h2>Kapoof 0.1.1</h2>
 <p>This update improves close and minimize effects and adds a way to export diagnostics for support.</p>
