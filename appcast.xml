@@ -3,6 +3,39 @@
     <channel>
         <title>Kapoof</title>
         <item>
+            <title>0.1.3</title>
+            <pubDate>Thu, 10 Dec 2026 21:39:21 +0200</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/kapoof-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                        <h2>Kapoof 0.1.3</h2>
+                        <p>This update adds effects for quitting and hiding apps, a new Pixel Dissolve effect, and can quit an app when you close its last window. Close and minimize effects are also more reliable.</p>
+                        <h3>New</h3>
+                        <ul>
+                            <li><strong>Effects when you quit an app:</strong> Command-Q, Option-Command-Q, the app menu’s Quit and Quit in the Dock menu play your Close effect on the app’s front window. Turn it off in Settings › General › Animate app quit.</li>
+                            <li><strong>Hide has its own effect:</strong> Hide is now an action in the Animation Library next to Minimize and Close, with any close effect or Shuffle. Fade is the default; choose System Default to leave hiding to macOS.</li>
+                            <li><strong>Quit apps when their last window closes:</strong> Turn on Settings › General › Quit apps when their last window closes, and closing an app’s last window with the red button quits it. Apps can still ask you to save. It’s off until you turn it on, never quits Finder, and skips apps on the Always keep open list, which starts with common chat apps.</li>
+                            <li><strong>Pixel Dissolve:</strong> A new effect in the Animation Library’s Basic pack, with its own sound. The window breaks into little squares in its own colors that drift up and to the right. Use it for Close, Minimize or Hide.</li>
+                        </ul>
+                        <h3>What changed</h3>
+                        <ul>
+                            <li>Close effects play for windows that apps hide instead of closing.</li>
+                            <li>Minimize effects start sooner when macOS reports a minimize late.</li>
+                            <li>Command-W, Command-M and Command-H are recognized on every keyboard layout, including AZERTY.</li>
+                            <li>If Kapoof can’t save its Dock settings backup to its folder, it keeps the backup in its preferences instead, so minimize effects keep working.</li>
+                            <li>Export Diagnostics now says what held up a late close or minimize.</li>
+                        </ul>
+                        <p>If an effect fails or stutters, reproduce it, then choose Settings › About › Export Diagnostics… and send the file to support@appitstudio.com.</p>
+
+
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/kapoof-updates/releases/download/v0.1.3/Kapoof.dmg" length="6663275" type="application/octet-stream" sparkle:edSignature="euFNqT/F0J36GKcdCW/PeKP1/kI8uxSY4wFsISkj8vi50TfR0wJW0IjEhLLvsI+79fcclAdEBrE1MTG0nV8zAA=="/>
+        </item>
+        <item>
             <title>0.1.3-beta.2</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Thu, 10 Dec 2026 21:38:11 +0200</pubDate>
