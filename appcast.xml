@@ -3,6 +3,33 @@
     <channel>
         <title>Kapoof</title>
         <item>
+            <title>0.1.4-beta.1</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Thu, 17 Dec 2026 18:16:30 +0200</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>0.1.4-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/kapoof-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+        <h2>Kapoof 0.1.4 Beta 1</h2>
+        <p>Twelve new Pro animations bring movie magic and retro arcade effects to your windows. Use them for Close, Minimize, or Hide, or try them in the Animation Library. Turn on Sound to hear their synchronized cues.</p>
+        <h3>New in Movies and Retro</h3>
+        <ul>
+          <li><strong>Movies</strong> — Spell Strike, Stardust, Portal Drop, Tractor Beam, Light Speed, and Iris Out. Try Spell Strike to see two magic bolts collide and shatter your window.</li>
+          <li><strong>Retro</strong> — Tape Glitch, Arcade Blast, Neon Drive, Film Reel, Floppy Save, and Dot Pop. Try Floppy Save to watch a window turn into a disk and slide into a drive.</li>
+        </ul>
+        <h3>Fixes</h3>
+        <ul>
+          <li>Close animations avoid flashing a still image of the window after it disappears.</li>
+          <li>If the Dock can’t start or Kapoof can’t access its settings backup, setup now shows a clearer message and offers Retry. Retrying leaves your other effects running.</li>
+        </ul>
+        <p>If an effect fails or stutters, reproduce it, then choose <strong>Settings › About › Export Diagnostics…</strong> and send the report to support@appitstudio.com.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/kapoof-updates/releases/download/v0.1.4-beta.1/Kapoof.dmg" length="7334295" type="application/octet-stream" sparkle:edSignature="BplcvkeXfpukIf18F/lGBvuYeNu+21nVvlO64nFcLgCBpvaDsgVrJhq+YnC2EHMY8apHBLazDQD5au5X8NWWBQ=="/>
+        </item>
+        <item>
             <title>0.1.3</title>
             <pubDate>Thu, 10 Dec 2026 21:39:21 +0200</pubDate>
             <sparkle:version>19</sparkle:version>
