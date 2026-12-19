@@ -3,6 +3,33 @@
     <channel>
         <title>Kapoof</title>
         <item>
+            <title>0.1.4-beta.4</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Sat, 19 Dec 2026 14:00:51 +0200</pubDate>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>0.1.4-beta.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/kapoof-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                <h2>Kapoof 0.1.4 Beta 4</h2>
+                <h3>Mirrored and virtual displays</h3>
+                <ul>
+                  <li><strong>No more frozen weather</strong> — On some display setups, such as a virtual HiDPI display from BetterDisplay mirrored to your monitor, snow and other Screen effects could stop and hang in mid-air. They now keep falling, and if macOS stops sending frames, Kapoof starts them again on its own.</li>
+                  <li><strong>Full window animations</strong> — On those setups, Close, Minimize, and Hide animations now play in full instead of switching to a simpler version or being cut short.</li>
+                </ul>
+                <h3>Smoother Hide</h3>
+                <ul>
+                  <li><strong>Command-H</strong> — The Hide animation now starts from the picture Kapoof takes as you press Command, so the window no longer flashes away before it plays.</li>
+                  <li><strong>Dock clicks</strong> — The fix for the brief flash when you click an app’s Dock icon now works in more cases.</li>
+                </ul>
+                <p>If an effect freezes, flashes, or stutters, choose <strong>Settings › About › Export Diagnostics…</strong> right after it happens and send the report to support@appitstudio.com.</p>
+
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/kapoof-updates/releases/download/v0.1.4-beta.4/Kapoof.dmg" length="7736083" type="application/octet-stream" sparkle:edSignature="G3byN9c32SPLhtqkBW2b2jr8F9oaBw7s6a3TdvK8iP99wt2p1MS50zIGgpI8fmMlBQXq4NHJ/ZopkqyammyOAA=="/>
+        </item>
+        <item>
             <title>0.1.4-beta.3</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Sat, 19 Dec 2026 12:28:09 +0200</pubDate>
