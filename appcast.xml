@@ -3,6 +3,34 @@
     <channel>
         <title>Kapoof</title>
         <item>
+            <title>0.1.4-beta.2</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Sat, 19 Dec 2026 10:50:05 +0200</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>0.1.4-beta.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/kapoof-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                <h2>Kapoof 0.1.4 Beta 2</h2>
+                <p>Kapoof now brings weather to your whole screen. Snow, rain, leaves and more fall across your desktop, settle on top of your windows and the Dock, and react to what you do. Screen effects stay off until you pick one.</p>
+                <h3>New: Screen effects</h3>
+                <ul>
+                  <li><strong>Seven effects</strong> — Snow, Rain, Storm, Leaves, Blossoms, Confetti, and Fireflies. Pick one in the new Screen section of the Animation Library, next to Minimize, Close, and Hide, or from Screen Effect in the menu bar. Snow is free; the others are Pro.</li>
+                  <li><strong>It piles up</strong> — Snow, leaves, petals, and confetti build up on top of your windows and along the Dock. Drag or shake a window and its pile falls off. Move the pointer over a pile to brush it away, or choose Clear to remove everything.</li>
+                  <li><strong>The Dock joins in</strong> — When Dock magnification is on, the growing icons knock the snow off as you move along the Dock.</li>
+                  <li><strong>Storm</strong> — Slanting rain with lightning bolts that strike down to your windows and the Dock, and flashes that light up the sky.</li>
+                  <li><strong>Your window effects play with the weather</strong> — Black Hole swallows the snowflakes around it, Paper Burn burns them up, and Explode scatters them.</li>
+                  <li><strong>Over or behind your windows</strong> — Choose Behind Windows to keep the weather on your desktop and out of the way of your work. It still settles on top of your windows and the Dock.</li>
+                  <li><strong>Gentle on your Mac</strong> — Choose Light, Medium, or Heavy. On battery, Kapoof uses fewer particles to save energy, or you can choose to pause the weather.</li>
+                </ul>
+                <p>If an effect fails or stutters, reproduce it, then choose <strong>Settings › About › Export Diagnostics…</strong> and send the report to support@appitstudio.com.</p>
+
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/kapoof-updates/releases/download/v0.1.4-beta.2/Kapoof.dmg" length="7709056" type="application/octet-stream" sparkle:edSignature="gkKWuFJHZr+B7w2YhwnnQpT0fx8sQ2H3AJ7SGIEYeh8Y/PKY7Gga613D/nognMKMhfCZQi0+OOXdw0Ak0aS4BQ=="/>
+        </item>
+        <item>
             <title>0.1.4-beta.1</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Thu, 17 Dec 2026 18:16:30 +0200</pubDate>
