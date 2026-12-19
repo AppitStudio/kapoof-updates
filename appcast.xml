@@ -3,6 +3,24 @@
     <channel>
         <title>Kapoof</title>
         <item>
+            <title>0.1.4-beta.3</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Sat, 19 Dec 2026 12:28:09 +0200</pubDate>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>0.1.4-beta.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/kapoof-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+        <h2>Kapoof 0.1.4 Beta 3</h2>
+        <h3>Smoother Minimize and Hide animations</h3>
+        <p>This beta reduces a flicker that could make a window disappear and briefly flash back before the animation started, especially when clicking an app’s Dock icon.</p>
+        <p>If you still see a flash, choose <strong>Settings › About › Export Diagnostics…</strong> right after it happens. Send the report to support@appitstudio.com and mention which Dock app and animation you used.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/kapoof-updates/releases/download/v0.1.4-beta.3/Kapoof.dmg" length="7724860" type="application/octet-stream" sparkle:edSignature="+tXvkxzuR01P+KdwUptNExCGQJCxtmtV/C1HipXdxa9ddc18Wh7NPSDBsadFLXYtjuM1IvgV+ze8XN9EGazRAQ=="/>
+        </item>
+        <item>
             <title>0.1.4-beta.2</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Sat, 19 Dec 2026 10:50:05 +0200</pubDate>
