@@ -3,6 +3,39 @@
     <channel>
         <title>Kapoof</title>
         <item>
+            <title>0.1.4-beta.5</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Sat, 19 Dec 2026 17:28:08 +0200</pubDate>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>0.1.4-beta.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/kapoof-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                        <h2>Kapoof 0.1.4 Beta 5</h2>
+                        <h3>A new look for Screen effects</h3>
+                        <ul>
+                          <li><strong>Live desktop preview</strong> — The Screen section of the Animation Library now shows a small live desktop with your effect on it. It changes as soon as you change a setting: more or less snow, falling over or behind windows, landing on windows or the Dock, clearing the piles, or brushing them away with the pointer.</li>
+                          <li><strong>All options in one panel</strong> — Intensity, Placement, Lands on, the pointer, full-screen and On battery options now sit together right under the preview.</li>
+                        </ul>
+                        <h3>Easier on your Mac</h3>
+                        <ul>
+                          <li><strong>Lighter Screen effects</strong> — Snow, rain, leaves and the other Screen effects do less work while they run, so they use less of your Mac’s processor and graphics power.</li>
+                          <li><strong>Preview pauses when hidden</strong> — The live preview stops while the Animation Library window is hidden, minimized or covered.</li>
+                        </ul>
+                        <h3>Animation Library</h3>
+                        <ul>
+                          <li><strong>New pack</strong> — A “New” category at the top of the Library gathers the latest animations, such as Spell Strike, Stardust, Portal Drop, Tape Glitch and Floppy Save, so they’re easy to find.</li>
+                          <li><strong>Polish</strong> — Tiles and buttons give a soft press when you click them, and the preview cards have a cleaner look.</li>
+                        </ul>
+                        <p>If a Screen effect stutters or freezes, choose <strong>Settings › About › Export Diagnostics…</strong> right after it happens and send the report to support@appitstudio.com.</p>
+
+
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/kapoof-updates/releases/download/v0.1.4-beta.5/Kapoof.dmg" length="7924832" type="application/octet-stream" sparkle:edSignature="+oNXjwu/fyD2prVxnV+YEP3P+w6mA920XOeb5CjFq2QnuJTnnuvKF4PITqoiXp07bHzfMtW/8RPNWR3LF7UlCw=="/>
+        </item>
+        <item>
             <title>0.1.4-beta.4</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Sat, 19 Dec 2026 14:00:51 +0200</pubDate>
