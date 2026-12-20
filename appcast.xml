@@ -3,6 +3,40 @@
     <channel>
         <title>Kapoof</title>
         <item>
+            <title>0.1.4</title>
+            <pubDate>Sun, 20 Dec 2026 21:10:28 +0200</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/kapoof-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+        <h2>Kapoof 0.1.4 — Let it snow on your Mac! ❄️</h2>
+        <p>Open the Animation Library and choose Screen to try an effect across your desktop. Watch Ice Shatter scatter the snow on a window or Black Hole pull in nearby fireflies. Screen effects stay off until you pick one.</p>
+        <h3>Screen effects</h3>
+        <ul>
+            <li><strong>Seven effects</strong> — Basic includes Snow. Pro adds Rain, Storm, Leaves, Blossoms, Confetti and Fireflies. Choose None to turn them off without changing your window animations.</li>
+            <li><strong>A live preview</strong> — Adjust the intensity, put effects behind your windows or let snow, leaves, petals and confetti collect on your windows and Dock. Brush them away with your pointer or shake a window to clear it.</li>
+            <li><strong>Screen recordings</strong> — To capture screen effects with the built-in Mac recorder, record the entire display or a selected area. Recording a single app window leaves them out.</li>
+        </ul>
+        <h3>Twelve new Pro window animations</h3>
+        <ul>
+            <li><strong>Movies</strong> — Try Spell Strike, Stardust, Portal Drop, Tractor Beam, Light Speed and Iris Out.</li>
+            <li><strong>Retro</strong> — Choose Tape Glitch, Arcade Blast, Neon Drive, Film Reel, Floppy Save or Dot Pop.</li>
+            <li><strong>Animation Library</strong> — Find the latest effects under New. Use them for Close, Minimize or Hide, and turn on Sound to hear each one.</li>
+        </ul>
+        <h3>Fixes and improvements</h3>
+        <ul>
+            <li><strong>Smoother window animations</strong> — Windows are less likely to flash when you close them, click a Dock icon to minimize or hide them, or press Command-H.</li>
+            <li><strong>Mirrored displays</strong> — Screen effects keep moving and window animations play through on mirrored and virtual displays.</li>
+            <li><strong>On battery</strong> — Choose to use fewer particles or pause screen effects while your Mac runs on battery.</li>
+            <li><strong>Dock setup</strong> — If Kapoof can’t start the Dock or access its settings backup, you can retry setup while your other effects keep running.</li>
+        </ul>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/kapoof-updates/releases/download/v0.1.4/Kapoof.dmg" length="7922156" type="application/octet-stream" sparkle:edSignature="FoFsldVlWlKLYLugS3xUzfciyMrZz9XyH458NQLUhNY8cih6h9+TdF+hz9v0oWgC+d+J9l4X2mErPjpo5tUpAg=="/>
+        </item>
+        <item>
             <title>0.1.4-beta.6</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Sun, 20 Dec 2026 20:23:14 +0200</pubDate>
