@@ -3,6 +3,24 @@
     <channel>
         <title>Kapoof</title>
         <item>
+            <title>0.1.4-beta.6</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Sun, 20 Dec 2026 20:23:14 +0200</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>0.1.4-beta.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/kapoof-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+        <h2>Kapoof 0.1.4 Beta 6</h2>
+        <h3>Screen effects in recordings</h3>
+        <p>Snow, rain, confetti and other Screen effects now appear in recordings made with your Mac’s built-in recorder. They can also appear in screenshots.</p>
+        <p>To include the effects, record the entire display or a selected area. Recording a single app window leaves them out.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/kapoof-updates/releases/download/v0.1.4-beta.6/Kapoof.dmg" length="7924450" type="application/octet-stream" sparkle:edSignature="9HDVj4ANO2Mri8aaVMpnzzPxe6EogaCx2XEXqM0D+mPsqMNMWSa0TWIgOYh63Uu23zSwE/n8tz1isLsOjmWWDw=="/>
+        </item>
+        <item>
             <title>0.1.4-beta.5</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Sat, 19 Dec 2026 17:28:08 +0200</pubDate>
