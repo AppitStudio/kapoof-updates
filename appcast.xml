@@ -3,6 +3,34 @@
     <channel>
         <title>Kapoof</title>
         <item>
+            <title>0.1.5-beta.1</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Sun, 27 Dec 2026 16:36:08 +0200</pubDate>
+            <sparkle:version>27</sparkle:version>
+            <sparkle:shortVersionString>0.1.5-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/kapoof-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                <h2>Kapoof 0.1.5 Beta 1 — Signature Moves 💥</h2>
+                <p>Open the Animation Library and look under New to preview three Pro effects. Try them with Close, Minimize, Hide or Shuffle. Turn on Sound to hear each one.</p>
+                <h3>Signature Moves</h3>
+                <ul>
+                    <li><strong>Kapoof!</strong> — The window disappears in a puff of comic-book smoke and stars. Try it with Snow to send nearby flakes flying.</li>
+                    <li><strong>Lights Out</strong> — The window rolls up into its title bar. The green, yellow and red lights blink out one by one.</li>
+                    <li><strong>Slingshot</strong> — The window pulls back and springs into its Dock icon when you minimize it. When you close or hide it, or if the icon is out of sight, it snaps away in place.</li>
+                </ul>
+                <h3>More control over window effects</h3>
+                <ul>
+                    <li><strong>Separate sounds</strong> — Choose which actions make a sound in Settings › General › Playback. The Sound button in the library now controls just the selected action.</li>
+                    <li><strong>Never animate</strong> — Add apps under Settings › General › App Compatibility to skip window effects and automatic quitting. While a custom Minimize effect is on, those apps minimize instantly.</li>
+                    <li><strong>Fewer Dock restarts</strong> — If another app keeps changing your Dock settings, Kapoof now retries twice, restores your settings and waits for you to choose Retry. Close and Hide keep working.</li>
+                </ul>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/kapoof-updates/releases/download/v0.1.5-beta.1/Kapoof.dmg" length="8066775" type="application/octet-stream" sparkle:edSignature="dbvNYq6hc/Nhnl5SHLgv11ikCZeWBewS56V7r4dcLHFVEwpKtH2noG7jpK4dUK5j5JqztQxYN38PgHrFwrq4Cw=="/>
+        </item>
+        <item>
             <title>0.1.4</title>
             <pubDate>Sun, 20 Dec 2026 21:10:28 +0200</pubDate>
             <sparkle:version>26</sparkle:version>
