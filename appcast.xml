@@ -3,6 +3,27 @@
     <channel>
         <title>Kapoof</title>
         <item>
+            <title>0.1.5-beta.2</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Thu, 31 Dec 2026 10:37:05 +0200</pubDate>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>0.1.5-beta.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/kapoof-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                                <h2>Kapoof 0.1.5 Beta 2</h2>
+                                <h3>Clearer Minimize effects</h3>
+                                <ul>
+                                <li><strong>Your Dock setting, explained</strong> — While a Minimize effect is on, windows minimize into their app icon, even if you turned that off in your Mac’s Dock settings. The Animation Library now tells you when this happens. Your own setting comes back when you choose System Default or quit Kapoof.</li>
+                                </ul>
+                                <h3>Also in this beta</h3>
+                                <p>Everything from Beta 1: the Kapoof!, Lights Out and Slingshot effects, separate sounds for each action, apps you never want to animate, and fewer Dock restarts.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/kapoof-updates/releases/download/v0.1.5-beta.2/Kapoof.dmg" length="8071558" type="application/octet-stream" sparkle:edSignature="/hhELERtGfLxkbgudcnTLM1WRIcUe7LIoE/IO9D7TjRBn8H9W8eBRhlsDufgZv2wt2oWczNTo1ZhWtVpyUnFCQ=="/>
+        </item>
+        <item>
             <title>0.1.5-beta.1</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Sun, 27 Dec 2026 16:36:08 +0200</pubDate>
